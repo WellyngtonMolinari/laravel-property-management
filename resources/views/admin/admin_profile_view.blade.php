@@ -23,7 +23,7 @@
                 </div>
                 
                 <div class="mt-3">
-                  <label class="tx-11 fw-bolder mb-0 text-uppercase">Name:</label>
+                  <label class="tx-11 fw-bolder mb-0 text-uppercase">Nome:</label>
                   <p class="text-muted">{{ $profileData->name }}</p>
                 </div>
                 <div class="mt-3">
@@ -31,11 +31,11 @@
                   <p class="text-muted">{{ $profileData->email }}</p>
                 </div>
                 <div class="mt-3">
-                  <label class="tx-11 fw-bolder mb-0 text-uppercase">Phone:</label>
+                  <label class="tx-11 fw-bolder mb-0 text-uppercase">Celular:</label>
                   <p class="text-muted">{{ $profileData->phone }}</p>
                 </div>
                 <div class="mt-3">
-                  <label class="tx-11 fw-bolder mb-0 text-uppercase">Address:</label>
+                  <label class="tx-11 fw-bolder mb-0 text-uppercase">Endereço:</label>
                   <p class="text-muted">{{ $profileData->address }}</p>
                 </div>
                 <div class="mt-3 d-flex social-links">
@@ -59,18 +59,18 @@
              <div class="card">
               <div class="card-body">
 
-			<h6 class="card-title">Update Admin Profile </h6>
+			<h6 class="card-title">Atualizar Perfil</h6>
 
 			<form method="POST" action="{{ route('admin.profile.store') }}" class="forms-sample" enctype="multipart/form-data">
 				@csrf
 
 				<div class="mb-3">
-					<label for="exampleInputUsername1" class="form-label">Username</label>
+					<label for="exampleInputUsername1" class="form-label">Nome de Usuário</label>
    <input type="text" name="username" class="form-control" id="exampleInputUsername1" autocomplete="off" value="{{ $profileData->username }}">
 				</div>
 
 				<div class="mb-3">
- <label for="exampleInputEmail1" class="form-label">Name  </label>
+ <label for="exampleInputEmail1" class="form-label">Nome de perfil</label>
 					 <input type="text" name="name" class="form-control" id="exampleInputUsername1" autocomplete="off" value="{{ $profileData->name }}">
 				</div>
 
@@ -81,20 +81,20 @@
 
 
 <div class="mb-3">
- <label for="exampleInputEmail1" class="form-label">Phone   </label>
+ <label for="exampleInputEmail1" class="form-label">Celular   </label>
 					 <input type="text" name="phone" class="form-control" id="exampleInputUsername1" autocomplete="off" value="{{ $profileData->phone }}">
 				</div>
 
 
 
 <div class="mb-3">
- <label for="exampleInputEmail1" class="form-label">Address  </label>
+ <label for="exampleInputEmail1" class="form-label">Endereço  </label>
 					 <input type="text" name="address" class="form-control" id="exampleInputUsername1" autocomplete="off" value="{{ $profileData->address }}">
 				</div>
 
 
 				<div class="mb-3">
- <label for="exampleInputEmail1" class="form-label">Photo   </label>
+ <label for="exampleInputEmail1" class="form-label">Avatar   </label>
 	 <input class="form-control"  name="photo" type="file" id="image">
 				</div>
 
@@ -106,7 +106,7 @@
 				 
 
 				 
-	 <button type="submit" class="btn btn-primary me-2">Save Changes </button>
+	 <button type="submit" class="btn btn-primary me-2">Salvar Alterações </button>
 			 
 			</form>
 

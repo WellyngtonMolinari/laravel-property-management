@@ -1,7 +1,7 @@
  <nav class="sidebar">
       <div class="sidebar-header">
-        <a href="#" class="sidebar-brand">
-          Easy<span>Admin</span>
+        <a href="{{ route('admin.dashboard') }}" class="sidebar-brand">
+          Tech<span>Mind</span>
         </a>
         <div class="sidebar-toggler not-active">
           <span></span>
@@ -11,20 +11,20 @@
       </div> 
       <div class="sidebar-body">
         <ul class="nav">
-          <li class="nav-item nav-category">Main</li>
+          <li class="nav-item nav-category">Principal</li>
           <li class="nav-item">
             <a href="{{ route('admin.dashboard') }}" class="nav-link">
               <i class="link-icon" data-feather="box"></i>
-              <span class="link-title">Dashboard</span>
+              <span class="link-title">Painel geral</span>
             </a>
           </li>
-          <li class="nav-item nav-category">RealEstate</li>
+          <li class="nav-item nav-category">Imobiliária</li>
          
           @if(Auth::user()->can('type.menu'))
           <li class="nav-item">
             <a class="nav-link" data-bs-toggle="collapse" href="#emails" role="button" aria-expanded="false" aria-controls="emails">
               <i class="link-icon" data-feather="mail"></i>
-              <span class="link-title">Property Type </span>
+              <span class="link-title">Tipos de Propriedade</span>
               <i class="link-arrow" data-feather="chevron-down"></i>
             </a>
             <div class="collapse" id="emails">
@@ -32,12 +32,12 @@
                
                @if(Auth::user()->can('all.type'))
                 <li class="nav-item">
-                  <a href="{{ route('all.type') }}" class="nav-link">All Type</a>
+                  <a href="{{ route('all.type') }}" class="nav-link">Todos os Tipos</a>
                 </li>
                   @endif
                  @if(Auth::user()->can('add.type'))
                 <li class="nav-item">
-                  <a href="{{ route('add.type') }}" class="nav-link">Add Type</a>
+                  <a href="{{ route('add.type') }}" class="nav-link">Adicionar Tipo</a>
                 </li>
                 @endif
                 
@@ -51,19 +51,19 @@
           <li class="nav-item">
             <a class="nav-link" data-bs-toggle="collapse" href="#state" role="button" aria-expanded="false" aria-controls="emails">
               <i class="link-icon" data-feather="mail"></i>
-              <span class="link-title">Property State </span>
+              <span class="link-title">Estados do Brasil</span>
               <i class="link-arrow" data-feather="chevron-down"></i>
             </a>
             <div class="collapse" id="state">
               <ul class="nav sub-menu">
                  @if(Auth::user()->can('state.all'))
                 <li class="nav-item">
-                  <a href="{{ route('all.state') }}" class="nav-link">All State</a>
+                  <a href="{{ route('all.state') }}" class="nav-link">Todos Estados</a>
                 </li>
                 @endif
                  @if(Auth::user()->can('state.add'))
                 <li class="nav-item">
-                  <a href="{{ route('add.state') }}" class="nav-link">Add State</a>
+                  <a href="{{ route('add.state') }}" class="nav-link">Adicionar Estados</a>
                 </li>
                 @endif
               </ul>
@@ -74,16 +74,16 @@
            <li class="nav-item">
             <a class="nav-link" data-bs-toggle="collapse" href="#amenitie" role="button" aria-expanded="false" aria-controls="emails">
               <i class="link-icon" data-feather="mail"></i>
-              <span class="link-title">Amenitie  </span>
+              <span class="link-title">Comodidates</span>
               <i class="link-arrow" data-feather="chevron-down"></i>
             </a>
             <div class="collapse" id="amenitie">
               <ul class="nav sub-menu">
                 <li class="nav-item">
-                  <a href="{{ route('all.amenitie') }}" class="nav-link">All Amenitie</a>
+                  <a href="{{ route('all.amenitie') }}" class="nav-link">Todas Comodidades</a>
                 </li>
                 <li class="nav-item">
-                  <a href="pages/email/read.html" class="nav-link">Add Amenitie</a>
+                  <a href="pages/email/read.html" class="nav-link">Adicionar Comodidades</a>
                 </li>
                 
               </ul>
@@ -94,16 +94,16 @@
            <li class="nav-item">
             <a class="nav-link" data-bs-toggle="collapse" href="#property" role="button" aria-expanded="false" aria-controls="emails">
               <i class="link-icon" data-feather="mail"></i>
-              <span class="link-title">Property  </span>
+              <span class="link-title">Propriedades  </span>
               <i class="link-arrow" data-feather="chevron-down"></i>
             </a>
             <div class="collapse" id="property">
               <ul class="nav sub-menu">
                 <li class="nav-item">
-                  <a href="{{ route('all.property') }}" class="nav-link">All Property</a>
+                  <a href="{{ route('all.property') }}" class="nav-link">Todas Propriedades</a>
                 </li>
                 <li class="nav-item">
-                  <a href="{{ route('add.property') }}" class="nav-link">Add Property</a>
+                  <a href="{{ route('add.property') }}" class="nav-link">Adicionar Propriedades</a>
                 </li>
                 
               </ul>
@@ -113,14 +113,14 @@
           <li class="nav-item">
             <a href="{{ route('admin.package.history') }}" class="nav-link">
               <i class="link-icon" data-feather="calendar"></i>
-              <span class="link-title">Package History</span>
+              <span class="link-title">Registro de Pacotes</span>
             </a>
           </li>
 
            <li class="nav-item">
             <a href="{{ route('admin.property.message') }}" class="nav-link">
               <i class="link-icon" data-feather="calendar"></i>
-              <span class="link-title">Property Message </span>
+              <span class="link-title">Central de Mensagens </span>
             </a>
           </li>
 
@@ -128,16 +128,16 @@
            <li class="nav-item">
             <a class="nav-link" data-bs-toggle="collapse" href="#testimonials" role="button" aria-expanded="false" aria-controls="emails">
               <i class="link-icon" data-feather="mail"></i>
-              <span class="link-title">Testimonials Manage </span>
+              <span class="link-title">Gerenciar Testemunhas</span>
               <i class="link-arrow" data-feather="chevron-down"></i>
             </a>
             <div class="collapse" id="testimonials">
               <ul class="nav sub-menu">
                 <li class="nav-item">
-                  <a href="{{ route('all.testimonials') }}" class="nav-link">All Testimonials</a>
+                  <a href="{{ route('all.testimonials') }}" class="nav-link">Todas Testemunhas</a>
                 </li>
                 <li class="nav-item">
-                  <a href="{{ route('add.testimonials') }}" class="nav-link">Add Testimonials</a>
+                  <a href="{{ route('add.testimonials') }}" class="nav-link">Adicionar Testemunhas</a>
                 </li>
                 
               </ul>
@@ -147,7 +147,7 @@
 
 
 
-          <li class="nav-item nav-category">User All Function</li>
+          <li class="nav-item nav-category">Gerenciar Usuários</li>
           
 
           <li class="nav-item">
@@ -159,10 +159,10 @@
             <div class="collapse" id="uiComponents">
               <ul class="nav sub-menu">
                 <li class="nav-item">
-                  <a href="{{ route('all.agent') }}" class="nav-link">All Agent </a>
+                  <a href="{{ route('all.agent') }}" class="nav-link">Todos Agentes</a>
                 </li>
                 <li class="nav-item">
-                  <a href="pages/ui-components/alerts.html" class="nav-link">Add Agent</a>
+                  <a href="pages/ui-components/alerts.html" class="nav-link">Adicionar Agente</a>
                 </li>
                 
               </ul>
@@ -174,13 +174,13 @@
                <li class="nav-item">
             <a class="nav-link" data-bs-toggle="collapse" href="#blogcategory" role="button" aria-expanded="false" aria-controls="uiComponents">
               <i class="link-icon" data-feather="feather"></i>
-              <span class="link-title">Blog Category </span>
+              <span class="link-title">Categorias do Blog</span>
               <i class="link-arrow" data-feather="chevron-down"></i>
             </a>
             <div class="collapse" id="blogcategory">
               <ul class="nav sub-menu">
                 <li class="nav-item">
-                  <a href="{{ route('all.blog.category') }}" class="nav-link">All Blog Category </a>
+                  <a href="{{ route('all.blog.category') }}" class="nav-link">Ver Categorias</a>
                 </li>
                 
                 
@@ -192,17 +192,17 @@
            <li class="nav-item">
             <a class="nav-link" data-bs-toggle="collapse" href="#Post" role="button" aria-expanded="false" aria-controls="uiComponents">
               <i class="link-icon" data-feather="feather"></i>
-              <span class="link-title">Blog Post </span>
+              <span class="link-title">Criar Postagens</span>
               <i class="link-arrow" data-feather="chevron-down"></i>
             </a>
             <div class="collapse" id="Post">
               <ul class="nav sub-menu">
                 <li class="nav-item">
-                  <a href="{{ route('all.post') }}" class="nav-link">All Post </a>
+                  <a href="{{ route('all.post') }}" class="nav-link">Ver Postagens </a>
                 </li>
 
                 <li class="nav-item">
-                  <a href="{{ route('add.post') }}" class="nav-link">Add Post </a>
+                  <a href="{{ route('add.post') }}" class="nav-link">Adicionar Postagem</a>
                 </li>
                 
                 
@@ -213,47 +213,47 @@
           <li class="nav-item">
             <a href="{{ route('admin.blog.comment') }}" class="nav-link">
               <i class="link-icon" data-feather="calendar"></i>
-              <span class="link-title">Blog Comment </span>
+              <span class="link-title">Comentários do Blog </span>
             </a>
           </li>
 
            <li class="nav-item">
             <a href="{{ route('smtp.setting') }}" class="nav-link">
               <i class="link-icon" data-feather="calendar"></i>
-              <span class="link-title">SMTP Setting </span>
+              <span class="link-title">SMTP Configurações </span>
             </a>
           </li>
 
           <li class="nav-item">
             <a href="{{ route('site.setting') }}" class="nav-link">
               <i class="link-icon" data-feather="calendar"></i>
-              <span class="link-title">Site Setting </span>
+              <span class="link-title">Configurações do Site </span>
             </a>
           </li>
 
 
-  <li class="nav-item nav-category">Role & Permission</li>
+  <li class="nav-item nav-category">Cargos e Permissões</li>
           <li class="nav-item">
             <a class="nav-link" data-bs-toggle="collapse" href="#advancedUI" role="button" aria-expanded="false" aria-controls="advancedUI">
               <i class="link-icon" data-feather="anchor"></i>
-              <span class="link-title">Role & Permission</span>
+              <span class="link-title">Cargos e Permissões</span>
               <i class="link-arrow" data-feather="chevron-down"></i>
             </a>
             <div class="collapse" id="advancedUI">
               <ul class="nav sub-menu">
                 <li class="nav-item">
-                  <a href="{{ route('all.permission') }}" class="nav-link">All Permission</a>
+                  <a href="{{ route('all.permission') }}" class="nav-link">Todas Permissões</a>
                 </li>
                 <li class="nav-item">
-                  <a href="{{ route('all.roles') }}" class="nav-link">All Roles </a>
+                  <a href="{{ route('all.roles') }}" class="nav-link">Todos Cargos</a>
                 </li>
 
                  <li class="nav-item">
-                  <a href="{{ route('add.roles.permission') }}" class="nav-link">Role in Permission </a>
+                  <a href="{{ route('add.roles.permission') }}" class="nav-link">Cargos e Permissões</a>
                 </li>
 
                 <li class="nav-item">
-                  <a href="{{ route('all.roles.permission') }}" class="nav-link">All Role in Permission </a>
+                  <a href="{{ route('all.roles.permission') }}" class="nav-link">Todos os Cargos e Perm.</a>
                 </li>
                 
               </ul>
@@ -264,16 +264,16 @@
              <li class="nav-item">
             <a class="nav-link" data-bs-toggle="collapse" href="#admin" role="button" aria-expanded="false" aria-controls="admin">
               <i class="link-icon" data-feather="anchor"></i>
-              <span class="link-title">Manage Admin User</span>
+              <span class="link-title">Administrador</span>
               <i class="link-arrow" data-feather="chevron-down"></i>
             </a>
             <div class="collapse" id="admin">
               <ul class="nav sub-menu">
                 <li class="nav-item">
-                  <a href="{{ route('all.admin') }}" class="nav-link">All Admin</a>
+                  <a href="{{ route('all.admin') }}" class="nav-link">Todos Admins</a>
                 </li>
                 <li class="nav-item">
-                  <a href="{{ route('add.admin') }}" class="nav-link">Add Admin </a>
+                  <a href="{{ route('add.admin') }}" class="nav-link">Adicionar Admin</a>
                 </li> 
               </ul>
             </div>
@@ -287,7 +287,7 @@
           
           <li class="nav-item nav-category">Docs</li>
           <li class="nav-item">
-            <a href="#" target="_blank" class="nav-link">
+            <a href="documentação.html" target="_blank" class="nav-link">
               <i class="link-icon" data-feather="hash"></i>
               <span class="link-title">Documentation</span>
             </a>

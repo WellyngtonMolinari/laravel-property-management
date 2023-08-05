@@ -9,7 +9,7 @@
 	<meta name="author" content="NobleUI">
 	<meta name="keywords" content="nobleui, bootstrap, bootstrap 5, bootstrap5, admin, dashboard, template, responsive, css, sass, html, theme, front-end, ui kit, web">
 
-	<title>Admin Login Page </title>
+	<title>Página de Login</title>
 
 	<style type="text/css">
 			
@@ -68,36 +68,36 @@
                 </div>
                 <div class="col-md-8 ps-md-0">
                   <div class="auth-form-wrapper px-4 py-5">
-                    <a href="#" class="noble-ui-logo logo-light d-block mb-2">Easy<span>Learning </span></a>
-                    <h5 class="text-muted fw-normal mb-4">Welcome back! Log in to your account.</h5>
+                    <a href="#" class="noble-ui-logo logo-light d-block mb-2">Tech<span>Mind </span></a>
+                    <h5 class="text-muted fw-normal mb-4">Bem Vindo! Insira suas credenciais</h5>
                    
 
      <form class="forms-sample" method="post" action="{{ route('login') }}">
        @csrf
 
                       <div class="mb-3">
-  <label for="login" class="form-label">Email/Name/Phone </label>
+  <label for="login" class="form-label">Email/Nome/Celular </label>
                         <input type="text" name="login" class="form-control" id="login" placeholder="Email">
                       </div>
 
                       <div class="mb-3">
-                        <label for="userPassword" class="form-label">Password</label>
+                        <label for="userPassword" class="form-label">Senha</label>
                         <input type="password" class="form-control" id="password" name="password" autocomplete="current-password" placeholder="Password">
                       </div>
                       <div class="form-check mb-3">
                         <input type="checkbox" class="form-check-input" id="authCheck">
                         <label class="form-check-label" for="authCheck">
-                          Remember me
+                          Lembrar-me
                         </label>
                       </div>
                       <div>
                       
                  <button type="submit" class="btn btn-outline-primary btn-icon-text mb-2 mb-md-0">
-                         	Login
+                         	Entrar
                           
                         </button>
                       </div>
-                      <a href="register.html" class="d-block mt-3 text-muted">Not a user? Sign up</a>
+                      <a href="register.html" class="d-block mt-3 text-muted">Não possui conta? Registrar</a>
                     </form>
 
 
